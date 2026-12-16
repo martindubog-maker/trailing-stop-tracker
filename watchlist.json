@@ -1,1 +1,1 @@
-{"watchlist":[{"symbol":"AAPL","trailing_stop_pct":8,"highest_price":358.54,"entry_price":331.34,"last_price":332.67,"last_updated":"2026-12-15T08:03:32Z","triggered":false}]}
+{"watchlist":[{"symbol":"AAPL","trailing_stop_pct":8,"highest_price":358.54,"entry_price":331.34,"last_price":327.68,"last_updated":"2026-12-16T03:39:24Z","triggered":true,"trigger_price":327.68}]}
